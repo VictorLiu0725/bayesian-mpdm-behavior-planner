@@ -11,6 +11,8 @@
   <img src="docs/media/mpdm_demo.gif" alt="Bayesian MPDM v4.6 6-Scene Closed-Loop Demo" width="900" />
 </p>
 
+> **Full 1080p 6-Scene Replay:** [Watch on YouTube](https://youtu.be/M-TsAj308wU) · **3-Lang Source Package:** [Gumroad (`$39` Launch Price)](https://gumroadalbert.gumroad.com/l/bayesian-mpdm-3lang)
+
 ---
 
 ## Why v4.6 Exists
