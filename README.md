@@ -3,7 +3,7 @@
 [![C++17 OpenMP](https://img.shields.io/badge/C%2B%2B17%20OpenMP-2.61--10.98%20ms%2Fstep-00599C?style=for-the-badge&logo=cplusplus)](#verified-benchmarks)
 [![Stress Benchmark](https://img.shields.io/badge/156%20Stress%20Runs-0%20Collisions-22c55e?style=for-the-badge)](#verified-benchmarks)
 [![3-Lang Aligned](https://img.shields.io/badge/3--Lang-C%2B%2B17%20%7C%20NumPy%20%7C%20MATLAB-475569?style=for-the-badge)](#runtime-environment)
-[![Source ZIP on Gumroad](https://img.shields.io/badge/Source%20ZIP-%2439%20on%20Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/bayesian-mpdm-3lang)
+[![Source ZIP on Gumroad](https://img.shields.io/badge/Source%20ZIP-%2439%20on%20Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gum.co/u/djrvjd8h)
 
 > **Architecture, Benchmark & Pre-Purchase Evaluation Repository:** Zero-ROS engineering implementation of **Multi-Policy Decision Making (MPDM)** with windowed Bayesian intent filtering, bounded up-to-16 joint intent-world enumeration with explicit tail-mass accounting, 10-second physically feasible brake-to-stop verification, and urban traffic signals and crosswalk pedestrians across **Pure C++17 + OpenMP**, **Python Pure-NumPy**, and **Base MATLAB (0 paid toolboxes)**.
 
@@ -21,7 +21,7 @@
 | **Runtime Environment** | Zero ROS, zero third-party C++ libraries, zero paid MATLAB toolboxes ([exact requirements](#runtime-environment)) |
 | **Delivery Package** | `Bayesian_MPDM_v4_6_MultiWorld_3Lang_6Scenes_EN_v1.0.zip` — C++17 + Python + MATLAB full buildable source, CTest, 156-run stress harness & live GUI ([file layout](#whats-included)) |
 | **License Scope** | Commercial Single-Seat License for individual R&D, internal prototyping, and benchmarking ([full terms](#license-scope)) |
-| **Full Source Package** | **[Get Bayesian MPDM v4.6 Source ZIP on Gumroad (`$39` one-time, lifetime access)](https://gumroadalbert.gumroad.com/l/bayesian-mpdm-3lang)** |
+| **Full Source Package** | **[Get Bayesian MPDM v4.6 Source ZIP on Gumroad (`$39` one-time, lifetime access)](https://gum.co/u/djrvjd8h)** |
 
 ---
 
@@ -98,6 +98,6 @@ The source package is licensed under a **Commercial Single-Seat License** (one-t
 
 ### Get the Full 3-Language Source Package
 
-**[Download Bayesian MPDM v4.6 Source ZIP on Gumroad (`$39` one-time purchase)](https://gumroadalbert.gumroad.com/l/bayesian-mpdm-3lang)**
+**[Download Bayesian MPDM v4.6 Source ZIP on Gumroad (`$39` one-time purchase)](https://gum.co/u/djrvjd8h)**
 
 *Technical notes & related write-ups: [victorliu0725.github.io](https://victorliu0725.github.io/)*
